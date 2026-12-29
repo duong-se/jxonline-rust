@@ -15,13 +15,21 @@ Bản viết lại **Võ Lâm Truyền Kỳ (JX Online)** bằng Rust (gồm `go
 
 ## Chạy nhanh
 
-1. Khởi động cụm server (`goddess` + `bishop` + `gameserver`):
+1. Kéo dữ liệu `data/` (submodule `jxonline-data`):
+
+```bash
+git submodule update --init --recursive
+```
+
+> Nếu mới clone repo, có thể dùng `git clone --recurse-submodules <URL_REPO>`.
+
+2. Khởi động cụm server (`goddess` + `bishop` + `gameserver`):
 
 ```bash
 JX_ADMIN_CARD_ACCOUNTS=ten_account_admin ./start.sh
 ```
 
-2. Khởi động client:
+3. Khởi động client:
 
 ```bash
 cargo run -p client -- data/client
