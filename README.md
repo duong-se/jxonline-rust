@@ -21,7 +21,7 @@ Bản viết lại **Võ Lâm Truyền Kỳ (JX Online)** bằng Rust (gồm `go
 git submodule update --init --recursive
 ```
 
-> Nếu mới clone repo, có thể dùng `git clone --recurse-submodules <URL_REPO>`.
+> Nếu mới clone repo, có thể dùng `git clone --recurse-submodules https://github.com/huynq55-v3/jxonline-rust.git`.
 
 2. Khởi động cụm server (`goddess` + `bishop` + `gameserver`):
 
