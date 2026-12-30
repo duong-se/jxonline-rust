@@ -597,10 +597,9 @@ mod tests {
     }
 
     #[test]
-    #[cfg_attr(no_simbot_data, ignore = "cần data/simbot")]
     fn example_config_file_parses_and_validates() {
         let path = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .join("../../data/simbot/config.example.json");
+            .join("../../config/simbot/config.example.json");
         let cfg = SimbotConfig::load_from_path(&path).unwrap();
         assert!(!cfg.enabled);
         assert!(!cfg.llm.enabled);
