@@ -1,0 +1,4 @@
+[submodule "data"]
+	path = data
+	url = https://github.com/huynq55-v3/jxonline-data.git
+	branch = main
