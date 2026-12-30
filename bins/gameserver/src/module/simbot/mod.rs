@@ -268,12 +268,12 @@ fn free_place(world: &World, map: i32, (cx, cy): (i32, i32), index: usize) -> (i
 }
 
 impl SimbotHost {
-    /// Load from `JX_SIMBOT_CONFIG` or `data/simbot/config.json`.
+    /// Load from `JX_SIMBOT_CONFIG` or `config/simbot/config.json`.
     /// When the config file is absent or `enabled: false`, zero files are created.
     pub fn load_default() -> Self {
         let config_path = std::env::var("JX_SIMBOT_CONFIG")
             .map(PathBuf::from)
-            .unwrap_or_else(|_| PathBuf::from("data/simbot/config.json"));
+            .unwrap_or_else(|_| PathBuf::from("config/simbot/config.json"));
         Self::from_config_path(config_path)
     }
 
